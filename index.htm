@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+      <div class="mobtop">
+        <select name="" id="s">
+          <option value="">Ferdi sexsler</option>
+          <option value="">Kicik biznes</option>
+          <option value="">KOB</option>
+          <option value="">Korparativ</option>
+        </select>
+        <div class="topcontact">
+          <p id="search"><i class="bi bi-search"></i></p>
+         <p id="az">AZ <i class="bi bi-chevron-down"></i></p>
+          <p id="tel"><i class="bi bi-telephone-fill"></i>937</p>
+        </div>
+      </div>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+         
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="#">Haqqimizda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Dayaniqli inkisaf hesabatlari</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Tarifler</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Xeberler</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Satinalmalar</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Xidmet sebekesi</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Arasdirma</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Investorla elaqe</a>
+              </li>
+
+            </ul>
+            <p><i class="bi bi-search"></i>Axtaris</p>
+            <p>Az<i class="bi bi-chevron-down"></i></p>
+            <p><i class="bi bi-telephone-fill"></i>937</p>
+          </div>
+        </div>
+      </nav>
+  
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="img/abb logo.svg" alt=""></a>
+            <i onclick="toggle()" class="bi bi-list menu-icon" id="menu-open"></i>
+            <i onclick="toggle()" class="bi bi-x-lg menu-icon" id="menu-close"></i>
+            <div id="hamburger">
+               <div class="ham-top">
+                <img class="ham-img" a src="img/abb logo.svg" alt="">
+                <div class="int"><i class="bi bi-arrow-bar-right"></i>Internet bankciliq</div> <br>
+                <div class="kry"><i class="bi bi-backpack4"></i>Karyera portali</div>
+               </div>
+              <div class="ham-chose">
+                    <p>Haqqimizda</p>
+                    <p>Dayaniqli inkisaf hesabatlari</p>
+                    <p>Tarifler</p>
+              </div>
+              <div class="dropdown">
+                <div class="kard"> 
+                    <div class="kard-hover">
+                      <h5>Kardlar</h5>
+                      <i id="down" class="bi bi-chevron-down"></i>
+                      <i id="up" class="bi bi-chevron-up"></i>
+                    </div>
+                    <div class="kard-alt">
+                      <p>Debet kartlar</p>
+                      <p>Kredit kartlari</p>
+                      <p>Lorem ipsum dolor sit.</p>
+                    </div>
+                </div>
+                <div class="kard"> 
+                    <div class="kard-hover">
+                      <h5>Kreditler</h5>
+                      <i id="down" class="bi bi-chevron-down"></i>
+                      <i id="up" class="bi bi-chevron-up"></i>
+                    </div>
+                    <div class="kard-alt">
+                      <p>Debet kartlar</p>
+                      <p>Kredit kartlari</p>
+                      <p>Lorem ipsum dolor sit.</p>
+                      <p>Debet kartlar</p>
+                      <p>Kredit kartlari</p>
+                      <p>Lorem ipsum dolor sit.</p>
+                      <p>Lorem ipsum dolor sit.</p>
+                    </div>
+                </div>
+                <div class="kard"> 
+                    <div class="kard-hover">
+                      <h5>Onlayn Xidmetler</h5>
+                      <i id="down" class="bi bi-chevron-down"></i>
+                      <i id="up" class="bi bi-chevron-up"></i>
+                    </div>
+                    <div class="kard-alt">
+                      <p>Debet kartlar</p>
+                      <p>Kredit kartlari</p>
+                      <p>Lorem ipsum dolor sit.</p>
+                      <p>Debet kartlar</p>
+                      <p>Kredit kartlari</p>
+                      <p>Lorem ipsum dolor sit.</p>
+                      <p>Lorem ipsum dolor sit.</p>
+                      <p>Lorem ipsum dolor sit.</p>
+                      <p>Debet kartlar</p>
+                      <p>Kredit kartlari</p>
+                      <p>Lorem ipsum dolor sit.</p>
+                      <p>Lorem ipsum dolor sit.</p>
+                    </div>
+                </div>
+                <div class="kard"> 
+                  <div class="kard-hover">
+                    <h5>Kesbek</h5>
+                    <i id="down" class="bi bi-chevron-down"></i>
+                    <i id="up" class="bi bi-chevron-up"></i>
+                  </div>
+                  <div class="kard-alt">
+                    <p>Debet kartlar</p>
+                    <p>Kredit kartlari</p>
+                    <p>Lorem ipsum dolor sit.</p>
+                    <p>Debet kartlar</p>
+                  </div>
+              </div>
+                <div class="kard"> 
+                  <div class="kard-hover">
+                    <h5>Kampaniyalar</h5>
+                    <i id="down" class="bi bi-chevron-down"></i>
+                    <i id="up" class="bi bi-chevron-up"></i>
+                  </div>
+                  <div class="kard-alt">
+                    <p>Debet kartlar</p>
+                    <p>Kredit kartlari</p>
+                    <p>Lorem ipsum dolor sit.</p>
+                    <p>Debet kartlar</p>
+                  </div>
+              </div>
+              
+            </div>
+            
+          </div>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Ferdi sexler /</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Kicik Biznes /</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " >KOB /</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " >Korparativ /</a>
+              </li>
+            </ul>
+           <p class="colorblue"><i class="bi bi-backpack4"></i>Karyera portali</p>
+           <p class="colorblue"><i class="bi bi-arrow-bar-right"></i>Internet bankciliq</p>
+          </div>
+        </nav>
+       
+       
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+          <div class="container-fluid">
+           
+            <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link " href="#">Kartlar</a>
+                  <div class="megamenu">
+                    <div class="megemenuitems">
+                      <ul class="menu1">
+                        <li>Debet kartlari</li>
+                        <li>Adsiz debet kartlari uzre <br> resmilesdirme prosesi</li>
+                      </ul>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1">
+                      <li>Kredit kartlari</li>
+                  </div>
+                </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Kreditler</a>
+                  <div class="megamenu">
+                    <div class="megemenuitems">
+                      <ul class="menu1">
+                        <li>Onlayn kredit al</li>
+                        <li>Nagd kredit</li>
+                        <li>Emanetci kredit limiti</li>
+                        <li>Kart uzre kredit limiti</li>
+                      </ul>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1" id="borderr">
+                      <li>Kredit kartlari</li>
+                      <li>Onlayn kredit al</li>
+                      <li>Nagd kredit</li>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1">
+                      <img src="img/hover 2.webp" alt="">
+                    </ul>
+                </div>
+                <div class="megemenuitems">
+                  <ul class="menu1">
+                    <h2>Onlayn kredit Sifarisi</h2>
+                    <li>Butun ehtiyaclariniz ucun nagd pul krediti</li>
+                    <button>Daha etrafli</button>
+                  </ul>
+                </div>
+                </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Onlayn xidmetler</a>
+                  <div class="megamenu">
+                    <div class="megemenuitems">
+                      <ul class="menu1">
+                        <li>Onlayn kredit al</li>
+                        <li>Nagd kredit</li>
+                        <li>Emanetci kredit limiti</li>
+                        <li>Kart uzre kredit limiti</li>
+                      </ul>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1" id="borderr">
+                      <li>Kredit kartlari</li>
+                      <li>Onlayn kredit al</li>
+                      <li>Nagd kredit</li>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1">
+                      <img src="img/hover 1.webp" alt="">
+                    </ul>
+                </div>
+                <div class="megemenuitems">
+                  <ul class="menu1">
+                    <h2>Onlayn kredit Sifarisi</h2>
+                    <li>Butun ehtiyaclariniz ucun nagd pul krediti</li>
+                    <button>Daha etrafli</button>
+                  </ul>
+                </div>
+                </li>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link " href="#">Kampaniyalar</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Kesbek</a>
+                  <div class="megamenu">
+                    <div class="megemenuitems">
+                      <ul class="menu1">
+                        <li>Onlayn kredit al</li>
+                        <li>Nagd kredit</li>
+                        <li>Emanetci kredit limiti</li>
+                        <li>Kart uzre kredit limiti</li>
+                      </ul>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1" id="borderr">
+                      <li>Kredit kartlari</li>
+                      <li>Onlayn kredit al</li>
+                      <li>Nagd kredit</li>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1">
+                      <img src="img/hover 3.webp" alt="">
+                    </ul>
+                </div>
+                <div class="megemenuitems">
+                  <ul class="menu1">
+                    <h2>Onlayn kredit Sifarisi</h2>
+                    <li>Butun ehtiyaclariniz ucun nagd pul krediti</li>
+                    <button>Daha etrafli</button>
+                  </ul>
+                </div>
+                </li>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Emanetler</a>
+                  <div class="megamenu">
+                    <div class="megemenuitems">
+                      <ul class="menu1">
+                        <li>Debet kartlari</li>
+                        <li>Adsiz debet kartlari uzre <br> resmilesdirme prosesi</li>
+                        <li>Kredit kartlari</li>
+                      </ul>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1">
+                      <li>Kredit kartlari</li>
+                      <li>Kredit kartlari</li>
+                  </div>
+                </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link " href="#">Ipoteka</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link " href="#">Pul kocurmeleri</a>
+                  <div class="megamenu">
+                    <div class="megemenuitems">
+                      <ul class="menu1">
+                        <li>Debet kartlari</li>
+                        <li>Adsiz debet kartlari uzre <br> resmilesdirme prosesi</li>
+                       
+                      </ul>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1">
+                      <li>Kredit kartlari</li>
+                      
+                  </div>
+                </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link " href="#">Cari hesab</a>
+                  <div class="megamenu">
+                    <div class="megemenuitems">
+                      <ul class="menu1">
+                        <li>Debet kartlari</li>
+                        <li>Adsiz debet kartlari uzre <br> resmilesdirme prosesi</li>
+                        <li>Debet kartlari</li>
+                        <li>Adsiz debet kartlari uzre <br> resmilesdirme prosesi</li>
+                      </ul>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1">
+                      <li>Kredit kartlari</li> 
+                      <li>Kredit kartlari</li> 
+                      <li>Kredit kartlari</li> 
+                  </div>
+                </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link " href="#">Odenisler</a>
+                  <div class="megamenu">
+                    <div class="megemenuitems">
+                      <ul class="menu1">
+                        <li>Debet kartlari</li>
+                        <li>Adsiz debet kartlari uzre <br> resmilesdirme prosesi</li>
+                      </ul>
+                  </div>
+                  <div class="megemenuitems">
+                    <ul class="menu1">
+                      <li>Kredit kartlari</li> 
+                  </div>
+                </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link " href="#">Melumatlandirma ve standart xercler</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+    </header>
+
+    <main>
+      <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="3000">
+            <div class="common-slider">
+              <div class="s-text1">
+                <h1 >Fayda max oyunun <br>qaydalarını dəyişdir!</h1>
+                <p class="slider-p">ABB mobile-la xercledikce daha cox qazanin</p>
+                <button>Etrafli</button>
+              </div>
+              <div>
+                <img src="img/mains1.webp" class="d-block w-100" alt="...">
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" data-bs-interval="3000">
+            <div class="common-slider">
+              <div class="s-text1">
+                <h1 >Fayda max oyunun <br>qaydalarını dəyişdir!</h1>
+                <p class="slider-p">ABB mobile-la xercledikce daha cox qazanin</p>
+                <button>Etrafli</button>
+              </div>
+              <div>
+                <img src="img/mains2.webp" class="d-block w-100" alt="...">
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" data-bs-interval="3000">
+            <div class="common-slider">
+              <div class="s-text1">
+                <h1 >Fayda max oyunun <br>qaydalarını dəyişdir!</h1>
+                <p class="slider-p">ABB mobile-la xercledikce daha cox qazanin</p>
+                <button>Etrafli</button>
+              </div>
+              <div>
+                <img src="img/mains3.webp" class="d-block w-100" alt="...">
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" data-bs-interval="3000">
+            <div class="common-slider">
+              <div class="s-text1">
+                <h1>Fayda max oyunun <br>qaydalarını dəyişdir!</h1>
+                <p class="slider-p">ABB mobile-la xercledikce daha cox qazanin</p>
+                <button>Etrafli</button>
+              </div>
+              <div>
+                <img src="img/mains4.webp" class="d-block w-100" alt="...">
+              </div>
+            </div>
+          </div>
+        </div>
+       
+      </div>
+         <div class="sade">
+            <h2 class="sade-text">Sadə keçidlər</h2>
+            <div class="flex-3">
+              <div class="tam">
+                <div class="tam-text">
+                  <h5>Tam DigiKard</h5>
+                  <p>Bir çox üstünlüklərlə həm <br>rəqəmsal, həm real debet kart</p>
+                  <button>Sifaris edin</button>
+                </div>
+                <div class="tam-img">
+                  <img src="img/tam.webp" alt="">
+                </div>
+            </div>
+              <div class="tam">
+                <div class="tam-text">
+                  <h5>Nagd pul krediti</h5>
+                  <p>Bir çox üstünlüklərlə həm <br>rəqəmsal, həm real debet kart</p>
+                  <button>Sifaris edin</button>
+                </div>
+                <div class="tam-img">
+                  <img src="img/nagd.webp" alt="">
+                </div>
+            </div>
+              <div class="tam">
+                <div class="tam-text">
+                  <h5>Abb biz</h5>
+                  <p>Bir çox üstünlüklərlə həm <br>rəqəmsal, həm real debet kart</p>
+                  <button>Sifaris edin</button>
+                </div>
+                <div class="tam-img">
+                  <img src="img/abb biz.webp" alt="">
+                </div>
+            </div>
+          </div>
+          <div class="flex-3">
+            <div class="tam">
+             <div class="tam-text">
+               <h5>TamKart kredit karti</h5>
+               <p>Bir çox üstünlüklərlə həm <br>rəqəmsal, həm real debet kart</p>
+               <button>Sifaris edin</button>
+             </div>
+             <div class="tam-img">
+               <img src="img/tamkart.webp" alt="">
+             </div>
+         </div>
+           <div class="tam">
+             <div class="tam-text">
+               <h5>Investiya</h5>
+               <p>Bir çox üstünlüklərlə həm <br>rəqəmsal, həm real debet kart</p>
+               <button>Sifaris edin</button>
+             </div>
+             <div class="tam-img">
+               <img src="img/investiya.webp" alt="">
+             </div>
+         </div>
+           <div class="tam">
+             <div class="tam-text">
+               <h5 >Ipoteka krediti</h5>
+               <p>Bir çox üstünlüklərlə həm <br>rəqəmsal, həm real debet kart</p>
+               <button>Sifaris edin</button>
+             </div>
+             <div class="tam-img">
+               <img src="img/ipoteka.webp" alt="">
+             </div>
+         </div>
+         </div>
+          </div>
+        
+         <div class="teklif">
+           <div>
+              <img src="img/size ozel.webp" alt="">
+           </div>
+            <div class="teklif-text">
+              <h1>Sizə özəl kredit təklifimizi dərhal öyrənin !</h1>
+              <h6>400 000 AZN -dek faizsiz komissiya elde edin</h6>
+              <input type="text" class="teklif-in" placeholder="FIN kod *"> <br>
+              <input type="text" class="teklif-in" placeholder="Mobil telefon nomresi *"> 
+              <div class="radio">
+                <input type="checkbox" id="n"  name="option" >
+                <p>Kredit tarixçəm haqqında məlumatlarımın Azərbaycan Kredit Bürosundan <br>alınmasına və ASAN Finans/E-GOV sistemi vasitəsilə şəxsiyyəti təsdiq <br> edən sənəd, iş yeri, əmək haqqı və s. məlumatlarımın ABB-yə təqdim <br> edilməsinə razılıq verirəm</p>
+              </div>
+              <button id="myButton" disabled>Davam edin</button>
+            </div>
+
+
+         </div>
+
+
+        
+          
+        
+         <div class="kalkuyator">
+              <div class="calc">
+                <h1>Kredit kalkuyatoru</h1>
+               <div class="range-all">
+                <div id="range-left">
+                  <label>Kredit Məbləği: <span id="a1">1000</span> AZN</label><br>
+                <input type="range" id="a2" min="100" max="40000" step="100" value="1000" oninput="calc()"><br>
+      
+                </div>
+                <div>
+                  <label>Kredit Müddəti: <span id="b1">12</span> ay</label><br>
+                  <input type="range" id="b2" min="3" max="59" step="1" value="12" oninput="calc()"><br>
+          
+                </div>
+             <div>
+              <label>Faiz Dərəcəsi: <span id="c1">10</span> %</label><br>
+              <input type="range" id="c2" min="1" max="30" step="0.1" value="10" oninput="calc()"><br><br>
+             </div>
+               </div>
+      
+              </div>
+              <div class="calc2">
+               <div>
+                <span id="d1">0</span> <span id="azn">&#8380;</span> <br>
+                <strong id="st-border">Aylıq Ödəniş </strong>  <br>
+               </div>
+               <div>
+                <span id="d2">0</span> <span id="azn">&#8380;</span> <br>
+                <strong>Ümumi Ödəniş </strong>  <br>
+               </div>
+              <button id="calc-btn">Kredit alin</button>
+              </div>
+         </div>
+      
+        
+       <div class="number-btn">
+        <button id="applyButton-mob">Kredit alın</button>
+       </div>
+
+      </div>
+  
+
+
+        <!-- Swiper -->
+         <div class="swiper-top">
+            <h1>Xidmətlər</h1>
+         </div>
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="img/slider1.webp" alt="">
+            <h3>Xidmət ofisi ve ATM-lər</h3>
+          </div>
+          <div class="swiper-slide">
+            <img src="img/slider2.webp" alt="">
+            <h3>Onlayn növbə</h3>
+          </div>
+          <div class="swiper-slide">
+            <img src="img/slider3.webp" alt="">
+            <h3>Məlumat mərkəzi</h3>
+          </div>
+          <div class="swiper-slide">
+            <img src="img/slider 4.webp" alt="">
+            <h3>Kredit ödənişləri</h3>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+      <div class="mobile">
+        <div class="mobile-div">
+            <img src="img/slider1.webp" alt="">
+            <h4>Xidmət ofisi ve ATM - lər</h4>
+        </div>
+        <div class="mobile-div">
+          <img src="img/slider2.webp" alt="">
+          <h4>Məlumat mərkəzi</h4>
+        </div>
+        <div class="mobile-div">
+          <img src="img/slider3.webp" alt="">
+          <h4>Onlayn növbə</h4>
+        </div>
+        <div class="mobile-div">
+          <img src="img/slider 4.webp" alt="">
+          <h4>Kredit ödənişləri</h4>
+        </div>
+      </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+      <div class="valyuta">
+        <h3>Valyuta məzənnələri</h3>
+        <p>Son yenilənmə : 04.02.2025</p>
+      </div>
+  <div class="all-konvertor">
+    <div class="valyuta-m">
+      <div>
+        <p class="b">Valyuta</p>
+        <h3>USD</h3>
+        <h3>EUR</h3>
+        <h3>100 RUB</h3>
+      </div>
+      <div>
+        <p class="b">Satış</p>
+        <p class="reqem">1.7020</p>
+        <p class="reqem">1.7607 <i  id="green" class="bi bi-caret-up-fill"></i></p>
+        <p class="reqem">1.9600 <i id="red" class="bi bi-caret-down-fill"></i></p>
+      </div>
+      <div>
+        <p class="b">Alış</p>
+        <p class="reqem">1.6970</p>
+        <p class="reqem">1.7169 <i id="green" class="bi bi-caret-up-fill"></i></p>
+        <p class="reqem">1.4400 <i id="red" class="bi bi-caret-down-fill"></i></p>
+      </div>
+  </div>
+
+    
+  <div class="konvertor">
+    <h3>Valyuta Konvertoru</h3>
+    
+    <div class="input-container">
+      <input type="text" id="amount1" name="amount" placeholder="Satıram" oninput="update(true)"/>
+      <select id="currency1" name="currency" onchange="update(true)">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="AZN">AZN</option>
+        <option value="RUB">RUB</option>
+      </select>
+    </div>
+
+    <div class="input-container">
+      <input type="text" id="amount2" name="amount" placeholder="Alıram" oninput="update(false)"/>
+      <select id="currency2" name="currency" onchange="update(false)">
+        <option value="AZN">AZN</option>
+        <option value="EUR">EUR</option>
+        <option value="USD">USD</option>
+        <option value="RUB">RUB</option>
+      </select>
+    </div>
+</div>
+</div>
+
+  </div>
+      <div class="all-m">
+        <p>Bütün valyuta məzənnələri <i class="bi bi-chevron-right"></i></p>
+      </div>
+      
+      <div>
+       
+    <div class="xeberler">
+        <div class="xeberler-top">
+          <div class="x">
+            <div>
+              <h3>Xəbərlər</h3>
+            </div>
+            <div>
+              <p>Bütün xəbərlər <i class="bi bi-chevron-right"></i></p>
+            </div>
+          </div>
+        </div>
+        <div class="all-news">
+          <div class="new1">
+            <p class="news-text">Socar -in Yasil istiqrazlari ABB mobil tetbiqinde </p>
+            <p class="news-text-des">Socar -in Yasil istiqrazlari ABB mobil tetbiqinde </p>
+            <p id="date" class="date1">23.01.2025</p>
+        </div>
+        <div class="new1">
+          <p class="news-text">Abbas Ibrahimov: " Bu il ilk defe olaraq 35 minden artiq sehmdarimizla , vetendaslarimizla gelirlerimizi boluseceyik"</p>
+          <p class="news-text-des">Abbas Ibrahimov: " Bu il ilk defe olaraq 35 <br> minden artiq sehmdarimizla , vetendaslarimizla <br> gelirlerimizi boluseceyik"</p>
+          <p id="date" class="date2">23.01.2025</p>
+        </div>
+        <div class="new1">
+          <p class="news-text">ABB biznes proseslerinde SIMA Imza -nin genis tetbiqine basladi</p>
+          <p class="news-text-des">ABB biznes proseslerinde SIMA Imza -nin genis <br> tetbiqine basladi</p>
+          <p id="date" class="date3">23.01.2025</p>
+        </div>
+        </div>
+    </div>
+    <div class="reqem-top">
+        <h3>Rəqəmsal məhsullar</h3>
+    </div> 
+  <div class="reqemsal">
+  <div class="bgblue-part1">
+    <div class="bgblue1">
+      <div class="bg-img">
+          <img src="img/bgblue1.webp" alt="">
+      </div>
+      <div>
+       <h3>ABB mobile</h3>
+       <p class="bgblue-text">Her yerde ve her zaman istifade ede bileceyiniz sade ve suretli bank tetbiqi xidmetidir</p>
+       <p class="bgblue-text-des">Her yerde ve her zaman istifade ede <br>bileceyiniz sade ve suretli bank tetbiqi <br> xidmetidir</p>
+       <div class="icon">
+         <i class="bi bi-play-fill"></i>
+         <i class="bi bi-apple"></i>
+         <i class="bi bi-bag-fill"></i>
+       </div>
+      </div>
+     </div>
+     <div class="bgblue2">
+       <div class="bgblue2-i">
+         <img src="img/bgblue2.webp" alt="">
+       </div>
+       <div class="bgblue2-t">
+         <h3 class="bgblue-text">Yatırım imkanlarından faydalanın</h3>
+         <h3 class="bgblue-text-des">Yatirim imkanlarindan <br> faydalanin</h3>
+         <p class="bgblue-text">ABB Business Internet Bank ile biznes <br> emeliyyatlarinizi heyata kecirin</p>
+         <p class="bgblue-text-des">ABB Business Internet Bank <br> ile biznes emeliyyatlarinizi <br> heyata kecirin</p>
+         <button>Daxil olun</button>
+       </div>
+   </div>
+  </div>
+      <div class="bgblue-part2">
+        <div class="bgblue3">
+         <div class="bg-img">
+          <img src="img/bgblue1.webp" alt="">
+         </div>
+          <div class="b3">
+            <h3>ABB mobile</h3>
+            <p class="bgblue-text">Her yerde ve her zaman istifade ede bileceyiniz sade ve suretli bank tetbiqi xidmetidir</p>
+            <p class="bgblue-text-des">Her yerde ve her zaman istifade ede <br>bileceyiniz sade ve suretli bank tetbiqi <br> xidmetidir</p>
+            <div class="icon">
+              <i class="bi bi-play-fill"></i>
+              
+            </div>
+          </div>
+      </div>
+      <div class="bgblue4">
+       <div class="img-4">
+        <img src="img/bgblue4.webp" alt="">
+       </div>
+        <div class="bgblue2-t">
+          <h3 class="bgblue-text">Yatırım imkanlarından faydalanın</h3>
+          <h3 class="bgblue-text-des">Yatirim imkanlarindan <br>faydalanin</h3>
+          <p class="bgblue-text">Sehm ve investisiya fondlarinin paylarinin alisi ve satisi ucun genis imkanlar</p>
+          <p class="bgblue-text-des">Sehm ve investisiya fondlarinin paylarinin <br> alisi ve satisi ucun genis imkanlar</p>
+        <button>Daxil olun</button>
+        </div>
+    </div>
+      </div>
+</div>    
+    </main>
+    <footer>
+      <div class="log-tel">
+        <div>
+          <img src="img/abb logo.svg" alt="">
+        </div>
+        <div>
+          <p id="footer-c"><i class="bi bi-telephone-fill"></i>937</p>
+          <p class="colorblue" id="f-des"><i class="bi bi-arrow-bar-right"></i>Internet bankciliq</p>
+        </div>
+      </div>
+      <div class="f">
+        <p><b><span>Ferdi sexsler</span> /</b> Haqqimizda / Kicik biznes / <br> Investorla elaqe / KOB / Korparativ</p>
+      </div>
+      <div class="f-mob">
+          <div class="f-mob-text">
+            <h5>Ferdi Sexsler</h5>
+            <p>Kartlar</p>
+            <p>Kreditler</p>
+            <p>Onlayn Xidmet</p>
+            <p>Kampaniyalar</p>
+            <p>Kesbek</p>
+            <p>Emanetler</p>
+            <p>Emanetler</p>
+            <p>Ipoteka</p>
+            <p>Pul kocurmeleri</p>
+            <p>Cari Hesab</p>
+            <p>Odenisler</p>
+            <p>Sual-Cavab</p>
+            <p>Melumatladirma <br>ve Standart sertler</p>
+            <p>Faydali linkler</p>
+          </div>
+          <div  class="f-mob-text">
+            <h5>Haqqimizda</h5>
+            <p>Misssiya ve strateji <br> baxis</p>
+            <p>Rehberlik</p>
+            <p>Melumatladirma <br>aciqlanmasi</p>
+            <p>Brend merkezi</p>
+            <p>Toreme ve asili <br>muessilerde <br>istirak pati</p>
+            <p>Muxbir banklar</p>
+            <p>Maliyye <br> monitorinqi ve <br> komplayns</p>
+            <p>Insan Resurslari</p>
+            <p>Korporativ Sosial <br> Mesuliyyet / <br> Sponsurluq</p>
+            <p>Siyasətlərimiz</p>
+          </div>
+          <div  class="f-mob-text">
+              <h5>Kiçik biznes</h5>
+              <p>Onlayn kreditlər</p>
+              <p>Ödəniş sistemləri</p>
+              <p>Gündəlik bankçılıq</p>
+              <p>E-mühasibim</p>
+              <p>Fərdi müştəri <br> təmsilçiliyi</p>
+          </div>
+          <div  class="f-mob-text">
+              <h5>İnvestorla <br> əlaqə</h5>
+              <p>ABB səhmləri</p>
+              <p>Hesabatlar</p>
+              <p>Səhmdarlar</p>
+              <p>Reytinglər</p>
+              <p>Korporativ <br> təqdimat</p>
+              <p>Digər məlumatlar</p>
+          </div>
+          <div  class="f-mob-text">
+              <h5>KOB</h5>
+              <p>Biznes kreditləri</p>
+              <p>Məsafədən hesab br aç</p>
+              <p>ABB link</p>
+              <p>Xidmət paketləri</p>
+              <p>Ödəniş kartları</p>
+              <p>Sənədli <br> əməliyyatlar</p>
+              <p>Köçürmələr</p>
+              <p>Elektron bankçılıq</p>
+              <p>Hesablar</p>
+              <p>Əmanətlər</p>
+          </div>
+          <div  class="f-mob-text">
+            <h5>Korporativ</h5>
+            <p>Korporativ <br> kreditlər</p>
+            <p>Məsafədən hesab <br> aç</p>
+            <p>Ödəniş kartları</p>
+            <p>Əməkhaqqı <br>layihəsi</p>
+            <p>Sənədli <br> əməliyyatlar</p>
+            <p>Elektron bankçılıq</p>
+            <p>Köçürmələr</p>
+            <p>Hesablar</p>
+            <p>Əmanətlər</p>
+          </div>
+      </div>
+
+      <div class="elaqe">
+          <h5>Əlaqə</h5>
+          <p>Nizami kuc 67 Azerbaycan</p>
+          <p>Tel: (+994) 896 978 890</p>
+          <p>Faks: (+994) 896 978 890</p>
+          <p>E-poct: @info.edu.az</p>
+      </div>
+      <div class="app">
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-youtube"></i>
+        <i class="bi bi-twitter-x"></i>
+        <i class="bi bi-linkedin"></i>
+        
+      </div>
+      <div class="three-app">
+       
+        <div class="app1">
+          <div class="apple">
+            <i class="bi bi-apple"></i>
+          </div>
+          <div class="apple-text">
+            <p>yukleyin</p>
+            <h6>App store</h6>
+          </div>
+        </div>
+        <div class="app1">
+          <div class="apple">
+            <i class="bi bi-apple"></i>
+          </div>
+          <div class="apple-text">
+            <p>yukleyin</p>
+            <h6>App store</h6>
+          </div>
+        </div>
+        <div class="app1">
+          <div class="apple">
+            <i class="bi bi-apple"></i>
+          </div>
+          <div class="apple-text">
+            <p>yukleyin</p>
+            <h6>App store</h6>
+          </div>
+        </div>
+       </div>
+     <div class="last-mob">
+      <div class="logos">
+        <img id="sekil1" src="img/logo1.webp" alt="">
+        <img id="sekil1" src="img/logo2.webp" alt="">
+        <img class="l" src="img/logo3.webp" alt="">
+        <img class="l" src="img/logo4.webp" alt="">
+        
+      </div>
+    <div class="last">
+      <p>&copy; 2025 ABB - Bütün hüquqlar qorunur.</p>
+    </div> 
+   <div class="select-app">
+    <div class="app-des">
+      <i class="bi bi-instagram"></i>
+      <i class="bi bi-facebook"></i>
+      <i class="bi bi-youtube"></i>
+      <i class="bi bi-twitter-x"></i>
+      <i class="bi bi-linkedin"></i>
+      
+    </div>
+    <div class="last-select">
+      <select name="" id="l-select">
+        <option value="">AZ</option>
+        <option value="">EN</option>
+        <option value="">RU </option>
+      </select>
+     </div>
+     </div>
+   </div>
+  
+
+    </footer>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
